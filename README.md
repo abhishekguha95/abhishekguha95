@@ -59,11 +59,12 @@ LLM APIs · Embeddings · Vector Search · Retrieval Pipelines
 - **RAG System (v1 → v2 evolution)**  
   - Shifted from chat-based flow → **retrieval-first architecture**
   - Decoupled ingestion, indexing, and query pipelines  
-  - Focused on **response quality, grounding, and system performance**  
+  - Focused on **response quality, grounding, and system performance**
+  - https://github.com/abhishekguha95/chat-with-pdf
 
 - **learn-nodejs**  
-  Deep dive into Node.js internals & backend best practices  
-  → https://github.com/abhishekguha95/learn-nodejs  
+  - Deep dive into Node.js internals & backend best practices  
+  - https://github.com/abhishekguha95/learn-nodejs  
 
 ---
 
@@ -75,4 +76,3 @@ I’m interested in roles involving **backend architecture, distributed systems,
 
 ---
 
-> I build systems that scale—and evolve them to incorporate AI without compromising reliability.
