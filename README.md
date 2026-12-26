@@ -1,15 +1,15 @@
 # Hi, I'm Abhishek
 
-Senior backend engineer in Pune. I build payment and subscription systems that stay correct when things fail: a webhook that arrives twice, a third-party API that times out halfway through, a job that meets far more data than it was tested on.
+Backend engineer in Pune. At work I build and run production backend systems on Node.js, TypeScript and AWS. This GitHub is where I explore: side projects, new tools, and ideas I want to understand properly by building them.
 
-## What I work on
+## What I'm exploring
 
-- Payments, subscriptions and compliance workflows in Node.js and TypeScript
-- Event-driven processing with RabbitMQ and SQS: idempotency keys, retries, dead-letter queues
-- AWS production infrastructure with Terraform: ECS/Fargate, RDS PostgreSQL, SQS
-- Production reliability: incident response, root-cause fixes, runbooks
+- Retrieval and RAG: ingestion pipelines, embeddings, vector search, streaming LLM output
+- Event-driven systems: queues, retries, idempotency, failure handling
+- Go, Kafka and Kubernetes
+- How databases and distributed systems work under the hood
 
-My day-to-day work lives in private company repos. The projects here are where I try ideas out.
+My day-to-day work lives in private company repos.
 
 ## Stack
 
