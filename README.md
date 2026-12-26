@@ -1,78 +1,30 @@
-# 👋 Hi, I'm Abhishek
+# Hi, I'm Abhishek
 
-Backend Engineer with 5+ years of experience building **scalable, distributed systems** and evolving them with **AI capabilities**.
+Senior backend engineer in Pune. I build payment and subscription systems that stay correct when things fail: a webhook that arrives twice, a third-party API that times out halfway through, a job that meets far more data than it was tested on.
 
-I focus on designing **high-throughput, reliable systems** and integrating LLMs where they add real value—balancing **performance, cost, and system complexity**.
+## What I work on
 
----
+- Payments, subscriptions and compliance workflows in Node.js and TypeScript
+- Event-driven processing with RabbitMQ and SQS: idempotency keys, retries, dead-letter queues
+- AWS production infrastructure with Terraform: ECS/Fargate, RDS PostgreSQL, SQS
+- Production reliability: incident response, root-cause fixes, runbooks
 
-## ⚙️ What I Do
+My day-to-day work lives in private company repos. The projects here are where I try ideas out.
 
-- Design and scale **microservices & event-driven architectures**
-- Build **fault-tolerant systems** (idempotency, retries, backpressure, consistency)
-- Architect **data & async pipelines** for high-scale workloads
-- Integrate **LLMs into backend systems** (RAG, orchestration, AI workflows)
-- Optimize **latency, throughput, and cost** across services
+## Stack
 
----
+**Production:** Node.js · TypeScript · NestJS · Express · PostgreSQL · MongoDB · Redis · RabbitMQ · AWS (ECS/Fargate, RDS, SQS, S3) · Terraform · Docker · GitHub Actions
 
-## 🧠 Engineering Focus
+**Learning:** Go · Kafka · Kubernetes · database internals · retrieval and RAG
 
-- Distributed systems & system design at scale  
-- Event-driven architecture & async processing  
-- Data-intensive systems & storage trade-offs  
-- AI system integration (RAG, agents, evaluation)  
-- Observability (metrics, logs, tracing, system health)  
+## Side projects
 
----
+- [chat-with-pdf](https://github.com/abhishekguha95/chat-with-pdf): document Q&A with async ingestion over RabbitMQ, a Python embedding worker, gRPC retrieval and pgvector search, and a local LLM streaming answers over SSE
+- [llm-sse-stream](https://github.com/abhishekguha95/llm-sse-stream): a small Express server that streams local LLM output to the browser with Server-Sent Events
+- [url-shortener-aws](https://github.com/abhishekguha95/url-shortener-aws): a URL shortener with JWT auth and async click analytics through SQS, built to practise AWS deployment
 
-## 🛠️ Tech Stack
+## Writing
 
-**Languages**  
-JavaScript (Node.js) · TypeScript · Go · Python  
+- Chat with Your PDFs: An Exploration of RAG (Medium)
 
-**Data & Storage**  
-PostgreSQL · MongoDB · Redis · TimescaleDB · ScyllaDB · Elasticsearch  
-
-**Messaging & APIs**  
-REST · GraphQL · gRPC · WebSockets · RabbitMQ  
-
-**Infrastructure**  
-AWS (Lambda, EC2, S3, DynamoDB, CloudWatch) · Docker · Kubernetes · CI/CD  
-
-**AI Layer**  
-LLM APIs · Embeddings · Vector Search · Retrieval Pipelines  
-
----
-
-## 🔍 Current Focus
-
-- Designing **AI-augmented backend systems**  
-- Improving **retrieval quality & evaluation in RAG pipelines**  
-- Building **observable, production-ready AI services**  
-- Exploring **scalable system patterns for AI workloads**
-
----
-
-## 🚀 Featured Work
-
-- **RAG System (v1 → v2 evolution)**  
-  - Shifted from chat-based flow → **retrieval-first architecture**
-  - Decoupled ingestion, indexing, and query pipelines  
-  - Focused on **response quality, grounding, and system performance**
-  - https://github.com/abhishekguha95/chat-with-pdf
-
-- **learn-nodejs**  
-  - Deep dive into Node.js internals & backend best practices  
-  - https://github.com/abhishekguha95/learn-nodejs  
-
----
-
-## 📫 Reach Out
-
-I’m interested in roles involving **backend architecture, distributed systems, and AI integration at scale**.
-
-🔗 https://www.linkedin.com/in/abhishekguha1995/
-
----
-
+[LinkedIn](https://www.linkedin.com/in/abhishekguha1995/)
